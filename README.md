@@ -3,7 +3,7 @@
 Sistema completo de manufatura aditiva/gráfica em miniatura (área útil de $60 \times 60\text{ mm}$), desenvolvido com arquitetura de controle em malha fechada sobre microcontrolador **Raspberry Pi Pico** (MicroPython) e suíte desktop integrada em **Python** para supervisão, calibração e geração de trajetórias **G-Code** (CAM).
 
 <p align="center">
-  <img src="Imagens/Montagem%20Concluida.jpeg" alt="Protótipo Final Montado" width="48%" />
+  <img src="Imagens/MontagemFinal.jpeg" alt="Protótipo Final Montado" width="48%" />
 </p>
 
 ---
