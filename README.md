@@ -28,11 +28,11 @@ MiniPlotter/
 ├── PlotterInterface.py        # Terminal gráfico de controle, calibração e envio de G-Code
 ├── Posterizador.py            # Módulo CAM de vetorização Stencil (Marching Squares + RDP)
 ├── SeparaCor.py               # Módulo CAM de quantização K-Means e separação por cores
-├── CortesPeçasLaser/          # Arquivos SVGs de todas as peças deitadas
+├── CortesPeçasLaser/          # Arquivos SVGs das peças estruturais para corte a laser
 ├── Imagens/                   # Registros fotográficos de hardware, CAD, interfaces e testes
 ├── PCB/                       # Diagramas e arquivos necessários para a confecção da PCB
-├── PCB/Esquemas				       # Esquemas da placa
-├── PCB/PotatoCad 	           # Programa utilizado para desenhar a pcb(nem devia compartilhar, o natal chegou mais cedo)
+│   ├── Esquemas/              # Esquemas elétricos da placa
+│   └── PotatoCad/             # Software utilizado para desenhar a PCB(apenas por curiosidade)
 └── README.md                  # Documentação técnica do projeto
 ```
 
