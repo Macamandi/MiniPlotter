@@ -31,8 +31,8 @@ MiniPlotter/
 ├── CortesPeçasLaser/          # Arquivos SVGs de todas as peças deitadas
 ├── Imagens/                   # Registros fotográficos de hardware, CAD, interfaces e testes
 ├── PCB/                       # Diagramas e arquivos necessários para a confecção da PCB
-|	└--Esquemas				           # Esquemas da placa
-|	└--PotatoCad			           # Programa utilizado para desenhar a pcb(nem devia compartilhar, o natal chegou mais cedo)
+├── PCB/Esquemas				       # Esquemas da placa
+├── PCB/PotatoCad 	           # Programa utilizado para desenhar a pcb(nem devia compartilhar, o natal chegou mais cedo)
 └── README.md                  # Documentação técnica do projeto
 ```
 
