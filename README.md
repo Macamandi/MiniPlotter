@@ -4,7 +4,6 @@ Sistema completo de manufatura aditiva/gráfica em miniatura (área útil de $60
 
 <p align="center">
   <img src="Imagens/Montagem%20Concluida.jpeg" alt="Protótipo Final Montado" width="48%" />
-  <img src="Imagens/Modelo%203D%20concluído.jpeg" alt="Modelo CAD 3D do Projeto" width="48%" />
 </p>
 
 ---
@@ -31,6 +30,9 @@ MiniPlotter/
 ├── SeparaCor.py               # Módulo CAM de quantização K-Means e separação por cores
 ├── CortesPeçasLaser/          # Arquivos SVGs de todas as peças deitadas
 ├── Imagens/                   # Registros fotográficos de hardware, CAD, interfaces e testes
+├── PCB/                       # Diagramas e arquivos necessários para a confecção da PCB
+|	└--Esquemas				   # Esquemas da placa
+|	└--PotatoCad			   # Programa utilizado para desenhar a pcb(nem devia compartilhar, o natal chegou mais cedo)
 └── README.md                  # Documentação técnica do projeto
 ```
 
@@ -136,5 +138,3 @@ Abaixo estão registros de ensaios realizados diretamente na mesa de $60 \times 
 | `INVX` / `INVY` / `INVZ` | — | Inverte o sentido lógico de acionamento do respectivo eixo |
 | `STATUS` | — | Retorna leituras brutas dos ADCs, posição atual em $\text{mm}$ e estado do sensor Z |
 ```
-
-O `README.md` está pronto para ser salvo na raiz da pasta `MiniPlotter/` e enviado diretamente para o GitHub — todas as 17 imagens da pasta `Imagens/` já estão vinculadas em galerias organizadas!
