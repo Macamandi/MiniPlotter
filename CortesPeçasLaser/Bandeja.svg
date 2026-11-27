@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="125.37795mm"
+   height="94.377953mm"
+   viewBox="-387 -454 125.37795 94.377953"
+   version="1.1"
+   id="svg8"
+   sodipodi:docname="CortePlotterFinal3.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <defs
+     id="defs12" />
+  <sodipodi:namedview
+     id="namedview10"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="0.23480707"
+     inkscape:cx="1224.4095"
+     inkscape:cy="758.06917"
+     inkscape:window-width="1366"
+     inkscape:window-height="696"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg8" />
+  <title
+     id="title2">svgOutput</title>
+  <desc
+     id="desc4">made with tinkercad</desc>
+  <path
+     d="m -383.81203,-453.81102 h 112.00101 4 3 3 v 3 68 18.10199 3 1.89801 h -3 -7 -112 l -3,-3 v -88.00101 l 2.99899,-2.99899 m 116.00101,13.5 v 67 h 3 v -67 h -3"
+     fill="none"
+     stroke="#ff0000"
+     stroke-width="0.1mm"
+     id="path6"
+     sodipodi:nodetypes="ccccccccccccccccccccc" />
+  <metadata
+     id="metadata134">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>svgOutput</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+</svg>

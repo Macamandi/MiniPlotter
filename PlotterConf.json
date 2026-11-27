@@ -1,0 +1,23 @@
+{
+    "port": "/dev/ttyACM0",
+    "baudrate": 115200,
+    "inv_x": false,
+    "inv_y": false,
+    "inv_z": false,
+    "max_mm_x": 60.0,
+    "max_mm_y": 60.0,
+    "min_adc_x": 368,
+    "max_adc_x": 59744,
+    "min_adc_y": 397,
+    "max_adc_y": 60846,
+    "margin_mm": 0.0,
+    "fit_to_bed": false,
+    "mirror_x": true,
+    "mirror_y": false,
+    "step_delay": 1.0,
+    "mm_per_sec": 18.0,
+    "min_seg_mm": 0.5,
+    "offset_x": 10.0,
+    "offset_y": 10.0,
+    "ignore_z": false
+}
