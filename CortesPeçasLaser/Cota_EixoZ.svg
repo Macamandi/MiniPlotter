@@ -1,0 +1,3665 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="327.82816mm"
+   height="231.68774mm"
+   viewBox="-91 -115 327.82816 231.68774"
+   version="1.1"
+   id="svg814"
+   sodipodi:docname="Cota_EixoZ.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview816"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="false"
+     inkscape:zoom="0.34774141"
+     inkscape:cx="458.67416"
+     inkscape:cy="284.69431"
+     inkscape:window-width="1366"
+     inkscape:window-height="696"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg814" />
+  <title
+     id="title2">svgOutput</title>
+  <desc
+     id="desc4">made with tinkercad</desc>
+  <path
+     d="m 49.400059,104.57987 v -3 -0.002 h -3 V 88.581871 h 3 v -3.001999 h 7.994999 3.006001 8.497001 v 3.001999 h 3 10 v 12.995999 h -10 -3 v 0.002 3 H 49.400059 m 81.501001,0 v -3 h -6.003 V 82.081871 h 6.003 v -3 -10 h 4.847 8.148 v 10 3 h 7.002 v 19.497999 h -7.002 v 3 h -12.995 m 50.497,-4.498 v -17.999999 -3 -10 h 1 2 2 1.5 9 1.99801 10.00399 0.999 9.999 v 8.999001 1.000999 3 7.751999 1.248001 8.999999 h -9.999 -11.00299 -1.99801 -9 -5.5 -1 m -45.65,-77.999999 h -30.75 v -3 -8.333 -3.667 -10 h 30.748 v 3.00200003 h 8.335 0.003 V -2.918129 h 6.814 v 10 3.667 8.333 3 h -6.817 v -3 h -8.333 v 3 m 50.65,0 v -3 h -3 v -8.333 h 20.75 v -3.667 -27.083 h 4.75 v 27.083 3.667 h 3 v -3.667 -27.083 h 8 v 27.083 3.667 8.333 h -28.5 l -5,3 m -136.750402,0 -2.999598,-3.746253 v -0.0018 h -0.0014 l -0.0016,-0.002 v 0.002 H 24.397657 L 21.39806,14.587618 V 6.3344688 l 3.747502,-3.0005979 h 9.490708 12.01179 l 3,3.7480001 h 16.996998 5.306004 6.946399 l 3.000599,3.746255 v 8.253745 3 h -9.946998 -5.306004 -16.9974 m -117.300596,-54.75 v 8.335999 h 3.002998 0.002 v -8.335999 -0.003 h -0.002 v -27.745003 -3.003998 -10.996002 -3.003998 -0.498001 -0.002 -3 -19.497999 -3 h 19 v 3 13.002 6.496002 3 0.002 0.498001 3.003998 10.996002 3.003998 27.745003 0.003 h 0.148003 v 8.335999 h 3.004997 v -8.336002 h 2.847 v 8.335999 28.0140009 h -6 -19 -6 V -24.33213 -32.668129 h 2.997002 M 81.89806,-103.41813 v 3 h -3 v 3.000001 h 3 v 13 h -3 v 3 h 3 v 0.498001 2.501999 h -3 -30.498001 v -2.501999 -19.498002 -3 h 30.498001 3 m 65.99801,0 v 3 h 3.00199 v 19.498002 h -3.00199 v 3 h -12.99501 v -3 h -3.003 v -19.498002 h 3.003 v -3 h 12.99501 m 56.00399,25.500001 v -3.002998 h -3.002 v -8.594002 -5.306 -5.597001 -3 h 19 v 8.597001 5.306 8.594002 h -3.00199 v 3.002998 h -12.99601 m -4.334,165.250999 0.008,0.01199 0.35499,0.532013 0.43201,0.492005 0.49201,0.430999 0.54399,0.363999 0.587,0.289001 0.61901,0.210999 0.64199,0.126999 0.42501,0.02798 0.22799,0.01501 0.653,-0.043 0.642,-0.126999 0.61901,-0.210999 0.58699,-0.289001 0.544,-0.363999 0.49201,-0.430999 0.33099,-0.376976 0.101,-0.115029 0.363,-0.543999 0.29,-0.586998 0.21,-0.620002 0.128,-0.641999 0.042,-0.652 -0.0336,-0.522003 -0.008,-0.130991 -0.128,-0.641998 -0.21,-0.620003 -0.29,-0.586998 -0.16549,-0.248001 -0.19751,-0.295998 -0.101,-0.115028 -0.33099,-0.376976 -0.49201,-0.431 -0.544,-0.363998 -0.58699,-0.289002 -0.61901,-0.210998 -0.642,-0.126999 -0.653,-0.043 -0.22799,0.01501 -0.42501,0.02799 -0.64199,0.126999 -0.61901,0.210998 -0.587,0.289002 -0.54399,0.363998 -0.49201,0.431 -0.43201,0.492004 -0.19751,0.295998 -0.15748,0.236008 -0.008,0.01199 -0.29001,0.586998 -0.20999,0.620003 -0.128,0.641998 -0.008,0.130997 -0.0336,0.522003 0.042,0.652 0.128,0.641999 0.20999,0.620002 0.29001,0.586998 m 17.334,2.501 v -7.751996 -3 -1.000999 h -3.00399 v 1.000999 3 7.751999 1.248001 h 3.00359 V 89.83387 m -23,1.248001 v -9 -3 -1.000999 h -3.00399 v 1.000999 3 9 h 3.00399 m -135.752999,5.299004 0.114998,0.05685 0.061,0.03015 0.186,0.063 0.193001,0.039 0.196,0.012 0.195999,-0.012 0.193001,-0.039 0.186001,-0.063 0.175999,-0.087 0.164001,-0.109002 0.147,-0.130004 0.130001,-0.146996 0.108997,-0.164001 0.087,-0.176003 0.024,-0.07085 0.039,-0.115143 0.039,-0.193001 0.013,-0.195999 -0.013,-0.195999 -0.039,-0.193001 -0.039,-0.115143 -0.0088,-0.02586 -0.01524,-0.04501 -0.087,-0.175995 -0.108957,-0.163997 -0.130001,-0.147003 -0.147,-0.129997 -0.164001,-0.109001 -0.175999,-0.087 -0.186001,-0.063 -0.193001,-0.03899 -0.195999,-0.012 -0.195999,0.012 -0.193001,0.03899 -0.186,0.063 -0.061,0.03015 -0.114998,0.05685 -0.164003,0.109001 -0.146999,0.129997 -0.130001,0.147003 -0.108997,0.164002 -0.087,0.175995 -0.01524,0.04501 -0.04776,0.140999 -0.039,0.193001 -0.013,0.195999 0.013,0.195999 0.039,0.193001 0.063,0.185997 0.087,0.176003 0.108997,0.164001 0.130001,0.146996 0.146999,0.130004 0.164002,0.109002 m -111.493,-184.001007 0.300735,-0.101998 0.442261,-0.150001 0.704002,-0.348 0.653,-0.435997 0.590004,-0.517998 0.517998,-0.590008 0.435997,-0.653 0.348,-0.704 0.251999,-0.74299 0.152999,-0.771 0.051,-0.78301 -0.051,-0.783 -0.152999,-0.771 -0.251999,-0.74299 -0.09837,-0.199 -0.249634,-0.505 -0.435997,-0.653 -0.517998,-0.59 -0.590004,-0.51801 -0.653,-0.436 -0.704002,-0.348 -0.742996,-0.252 -0.771004,-0.153 -0.260994,-0.0173 -0.522003,-0.0347 -0.782997,0.052 -0.771004,0.153 -0.742996,0.252 -0.704002,0.348 -0.653,0.436 -0.590004,0.51801 -0.517998,0.59 -0.435997,0.653 -0.249634,0.505 -0.09837,0.199 -0.251999,0.74299 -0.152999,0.771 -0.052,0.783 0.052,0.78301 0.152999,0.771 0.251999,0.74299 0.348,0.704 0.435997,0.653 0.517998,0.590008 0.590004,0.517998 0.653,0.435997 0.704002,0.348 0.442261,0.150001 0.300735,0.101998 0.771004,0.152999 0.782997,0.051 0.782997,-0.051 0.771004,-0.152999 M 209.89906,97.08387 v -3.004997 h -11.00299 -1.99801 v 3.004997 h 1.99801 11.00299 m -22.001,-15.001999 v -3 -1.000999 -6.499001 h -3.5 v 7.5 3 15.5 h 3.5 v -6.5 -9 m -121.253002,-65.697 h 5.306004 v -3.606 h -5.306004 v 3.606 M -48.647941,-63.420128 h -12.254997 -0.75 v 3.003998 h 13.004997 v -3.003998 m 0,-14 h -12.254997 -0.75 v 3.003998 h 0.75 12.254997 v -3.003998 M 198.89607,72.078873 h -1.99801 v 3.004997 h 1.99801 10.00399 0.999 v -3.004997 h -0.999 -10.00399 m 9.899,-166.900002 v 5.306 h 3.20498 v -5.306 z"
+     fill="none"
+     stroke="#ff0000"
+     stroke-width="0.001mm"
+     id="path6"
+     style="display:inline;fill:#ff6600;fill-opacity:1" />
+  <defs
+     id="defs11">
+    <marker
+       id="seta_cota"
+       viewBox="0 0 10 10"
+       refX="5"
+       refY="5"
+       markerWidth="3"
+       markerHeight="3"
+       orient="auto-start-reverse">
+      <path
+         d="M 0,0 10,5 0,10 Z"
+         fill="#00ffff"
+         id="path8" />
+    </marker>
+  </defs>
+  <g
+     id="Camada_TrenaMaker"
+     transform="translate(19.35006,10.581871)">
+    <line
+       x1="-84"
+       y1="-114"
+       x2="-84"
+       y2="-121.43407"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line13" />
+    <line
+       x1="-65"
+       y1="-114"
+       x2="-65"
+       y2="-121.43407"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line15" />
+    <line
+       x1="-84"
+       y1="-121.43407"
+       x2="-65"
+       y2="-121.43407"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line17" />
+    <text
+       x="-74.5"
+       y="-122.43407"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text19">19.0</text>
+    <line
+       x1="-80.252998"
+       y1="-104"
+       x2="-80.252991"
+       y2="-104.00085"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line21" />
+    <line
+       x1="-84.211334"
+       y1="-104.02667"
+       x2="-84.211327"
+       y2="-104.02752"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line23" />
+    <line
+       x1="-80.252991"
+       y1="-104.00085"
+       x2="-84.211327"
+       y2="-104.02752"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line25" />
+    <text
+       x="-82.232162"
+       y="-105.01418"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text27">4.0</text>
+    <line
+       x1="-68.248001"
+       y1="-104"
+       x2="-68.248001"
+       y2="-104"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line29" />
+    <line
+       x1="-64.800209"
+       y1="-104.02667"
+       x2="-64.800209"
+       y2="-104.02667"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line31" />
+    <line
+       x1="-68.248001"
+       y1="-104"
+       x2="-64.800209"
+       y2="-104.02667"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line33" />
+    <text
+       x="-66.524109"
+       y="-105.01334"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text35">4.0</text>
+    <line
+       x1="-80.252998"
+       y1="-104"
+       x2="-80.252998"
+       y2="-118.52658"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line37" />
+    <line
+       x1="-68.248001"
+       y1="-104"
+       x2="-68.248001"
+       y2="-118.52658"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line39" />
+    <line
+       x1="-80.252998"
+       y1="-118.52658"
+       x2="-68.248001"
+       y2="-118.52658"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line41" />
+    <text
+       x="-74.250504"
+       y="-119.52658"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text43">12.0</text>
+    <line
+       x1="-74.25"
+       y1="-110.003"
+       x2="-74.305984"
+       y2="-110.00302"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line45" />
+    <line
+       x1="-74.248421"
+       y1="-114.02374"
+       x2="-74.304413"
+       y2="-114.02376"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line47" />
+    <line
+       x1="-74.305984"
+       y1="-110.00302"
+       x2="-74.304413"
+       y2="-114.02376"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line49" />
+    <text
+       x="-74.305199"
+       y="-113.01339"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text51">4.0</text>
+    <line
+       x1="-81.002998"
+       y1="-88.001999"
+       x2="-81.002998"
+       y2="-93.151321"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line53" />
+    <line
+       x1="-67.998001"
+       y1="-88.001999"
+       x2="-67.998001"
+       y2="-93.151321"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line55" />
+    <line
+       x1="-81.002998"
+       y1="-93.151321"
+       x2="-67.998001"
+       y2="-93.151321"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line57" />
+    <text
+       x="-74.500504"
+       y="-94.151321"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text59">13.0</text>
+    <line
+       x1="-81.002998"
+       y1="-84.998001"
+       x2="-81.002998"
+       y2="-84.998001"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line61" />
+    <line
+       x1="-81.002998"
+       y1="-74.001999"
+       x2="-81.002998"
+       y2="-74.001999"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line63" />
+    <line
+       x1="-81.002998"
+       y1="-84.998001"
+       x2="-81.002998"
+       y2="-74.001999"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line65" />
+    <text
+       x="-81.002998"
+       y="-80.5"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text67">13.0</text>
+    <line
+       x1="-81.002998"
+       y1="-88.001999"
+       x2="-82.496811"
+       y2="-88.001999"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line69" />
+    <line
+       x1="-81.002998"
+       y1="-84.998001"
+       x2="-82.496811"
+       y2="-84.998001"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line71" />
+    <line
+       x1="-82.496811"
+       y1="-88.001999"
+       x2="-82.496811"
+       y2="-84.998001"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line73" />
+    <text
+       x="-82.496811"
+       y="-87.5"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text75">3.0</text>
+    <line
+       x1="-84"
+       y1="-34.914001"
+       x2="-106.94137"
+       y2="-34.914001"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line77" />
+    <line
+       x1="-84"
+       y1="-114"
+       x2="-106.94137"
+       y2="-114"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line79" />
+    <line
+       x1="-106.94137"
+       y1="-34.914001"
+       x2="-106.94137"
+       y2="-114"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line81" />
+    <text
+       x="-106.94137"
+       y="-75.457001"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text83">79.1</text>
+    <line
+       x1="-87.002998"
+       y1="-34.914001"
+       x2="-101.84508"
+       y2="-34.914001"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line85" />
+    <line
+       x1="-87.002998"
+       y1="-43.25"
+       x2="-101.84508"
+       y2="-43.25"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line87" />
+    <line
+       x1="-101.84508"
+       y1="-34.914001"
+       x2="-101.84508"
+       y2="-43.25"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line89" />
+    <text
+       x="-101.84508"
+       y="-40.082001"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text91">8.3</text>
+    <line
+       x1="-90"
+       y1="-43.25"
+       x2="-96.020737"
+       y2="-43.25"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line93" />
+    <line
+       x1="-90"
+       y1="-6.9000001"
+       x2="-96.020737"
+       y2="-6.9000001"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line95" />
+    <line
+       x1="-96.020737"
+       y1="-43.25"
+       x2="-96.020737"
+       y2="-6.9000001"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line97" />
+    <text
+       x="-96.020737"
+       y="-26.075001"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text99">36.3</text>
+    <line
+       x1="-90"
+       y1="-43.25"
+       x2="-90"
+       y2="-47.566654"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line101" />
+    <line
+       x1="-87.002998"
+       y1="-43.25"
+       x2="-87.002998"
+       y2="-47.566654"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line103" />
+    <line
+       x1="-90"
+       y1="-47.566654"
+       x2="-87.002998"
+       y2="-47.566654"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line105" />
+    <text
+       x="-88.501495"
+       y="-48.566654"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text107">3.0</text>
+    <line
+       x1="-87.002998"
+       y1="-34.914001"
+       x2="-87.002998"
+       y2="-27.763903"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line109" />
+    <line
+       x1="-83.998001"
+       y1="-34.914001"
+       x2="-83.998001"
+       y2="-27.763903"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line111" />
+    <line
+       x1="-87.002998"
+       y1="-27.763903"
+       x2="-83.998001"
+       y2="-27.763903"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line113" />
+    <text
+       x="-85.500504"
+       y="-28.763903"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text115">3.0</text>
+    <line
+       x1="-90"
+       y1="-6.9000001"
+       x2="-90"
+       y2="1.3577912"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line117" />
+    <line
+       x1="-59"
+       y1="-6.9000001"
+       x2="-59"
+       y2="1.3577912"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line119" />
+    <line
+       x1="-90"
+       y1="1.3577912"
+       x2="-59"
+       y2="1.3577912"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line121" />
+    <text
+       x="-74.5"
+       y="0.35779116"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text123">31.0</text>
+    <line
+       x1="-84"
+       y1="-70.998001"
+       x2="-80.927788"
+       y2="-70.998001"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line125" />
+    <line
+       x1="-84"
+       y1="-34.914001"
+       x2="-80.927788"
+       y2="-34.914001"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line127" />
+    <line
+       x1="-80.927788"
+       y1="-70.998001"
+       x2="-80.927788"
+       y2="-34.914001"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line129" />
+    <text
+       x="-80.927788"
+       y="-53.956001"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text131">36.1</text>
+    <line
+       x1="29.049999"
+       y1="-89"
+       x2="22.157398"
+       y2="-89"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line133" />
+    <line
+       x1="29.049999"
+       y1="-114"
+       x2="22.157398"
+       y2="-114"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line135" />
+    <line
+       x1="22.157398"
+       y1="-89"
+       x2="22.157398"
+       y2="-114"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line137" />
+    <text
+       x="22.157398"
+       y="-102.5"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text139">25.0</text>
+    <line
+       x1="29.049999"
+       y1="-114"
+       x2="29.049999"
+       y2="-122.35531"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line141" />
+    <line
+       x1="62.548"
+       y1="-114"
+       x2="62.548"
+       y2="-122.35531"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line143" />
+    <line
+       x1="29.049999"
+       y1="-122.35531"
+       x2="62.548"
+       y2="-122.35531"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line145" />
+    <text
+       x="45.799"
+       y="-123.35531"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text147">33.5</text>
+    <line
+       x1="62.548"
+       y1="-111"
+       x2="62.548"
+       y2="-117.14019"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line149" />
+    <line
+       x1="59.548"
+       y1="-111"
+       x2="59.548"
+       y2="-117.14019"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line151" />
+    <line
+       x1="62.548"
+       y1="-117.14019"
+       x2="59.548"
+       y2="-117.14019"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line153" />
+    <text
+       x="61.048"
+       y="-118.14019"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text155">3.0</text>
+    <line
+       x1="62.548"
+       y1="-114"
+       x2="65.913544"
+       y2="-114"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line157" />
+    <line
+       x1="62.548"
+       y1="-111"
+       x2="65.913544"
+       y2="-111"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line159" />
+    <line
+       x1="65.913544"
+       y1="-114"
+       x2="65.913544"
+       y2="-111"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line161" />
+    <text
+       x="65.913544"
+       y="-113.5"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text163">3.0</text>
+    <line
+       x1="59.548"
+       y1="-111"
+       x2="65.913544"
+       y2="-111"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line165" />
+    <line
+       x1="59.548"
+       y1="-108"
+       x2="65.913544"
+       y2="-108"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line167" />
+    <line
+       x1="65.913544"
+       y1="-111"
+       x2="65.913544"
+       y2="-108"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line169" />
+    <text
+       x="65.913544"
+       y="-110.5"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text171">3.0</text>
+    <line
+       x1="62.548"
+       y1="-108"
+       x2="65.913544"
+       y2="-108"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line173" />
+    <line
+       x1="62.548"
+       y1="-95"
+       x2="65.913544"
+       y2="-95"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line175" />
+    <line
+       x1="65.913544"
+       y1="-108"
+       x2="65.913544"
+       y2="-95"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line177" />
+    <text
+       x="65.913544"
+       y="-102.5"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text179">13.0</text>
+    <line
+       x1="115.551"
+       y1="-114"
+       x2="115.551"
+       y2="-117.88048"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line181" />
+    <line
+       x1="128.54601"
+       y1="-114"
+       x2="128.54601"
+       y2="-117.88048"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line183" />
+    <line
+       x1="115.551"
+       y1="-117.88048"
+       x2="128.54601"
+       y2="-117.88048"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line185" />
+    <text
+       x="122.04851"
+       y="-118.88048"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text187">13.0</text>
+    <line
+       x1="115.551"
+       y1="-114"
+       x2="108.5887"
+       y2="-114"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line189" />
+    <line
+       x1="115.551"
+       y1="-111"
+       x2="108.5887"
+       y2="-111"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line191" />
+    <line
+       x1="108.5887"
+       y1="-114"
+       x2="108.5887"
+       y2="-111"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line193" />
+    <text
+       x="108.5887"
+       y="-113.5"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text195">3.0</text>
+    <line
+       x1="112.548"
+       y1="-111"
+       x2="108.5887"
+       y2="-111"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line197" />
+    <line
+       x1="112.548"
+       y1="-91.501999"
+       x2="108.5887"
+       y2="-91.501999"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line199" />
+    <line
+       x1="108.5887"
+       y1="-111"
+       x2="108.5887"
+       y2="-91.501999"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line201" />
+    <text
+       x="108.5887"
+       y="-102.251"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text203">19.5</text>
+    <line
+       x1="112.548"
+       y1="-91.501999"
+       x2="112.548"
+       y2="-88.501999"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line205" />
+    <line
+       x1="115.551"
+       y1="-91.501999"
+       x2="115.551"
+       y2="-88.501999"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line207" />
+    <line
+       x1="112.548"
+       y1="-88.501999"
+       x2="115.551"
+       y2="-88.501999"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line209" />
+    <text
+       x="114.0495"
+       y="-89.501999"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text211">3.0</text>
+    <line
+       x1="128.54601"
+       y1="-91.501999"
+       x2="128.54601"
+       y2="-88.513657"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line213" />
+    <line
+       x1="131.548"
+       y1="-91.501999"
+       x2="131.548"
+       y2="-88.513657"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line215" />
+    <line
+       x1="128.54601"
+       y1="-88.513657"
+       x2="131.548"
+       y2="-88.513657"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line217" />
+    <text
+       x="130.047"
+       y="-89.513657"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text219">3.0</text>
+    <line
+       x1="128.54601"
+       y1="-88.501999"
+       x2="128.54601"
+       y2="-85.369766"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line221" />
+    <line
+       x1="115.551"
+       y1="-88.501999"
+       x2="115.551"
+       y2="-85.369766"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line223" />
+    <line
+       x1="128.54601"
+       y1="-85.369766"
+       x2="115.551"
+       y2="-85.369766"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line225" />
+    <text
+       x="122.04851"
+       y="-86.369766"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text227">13.0</text>
+    <line
+       x1="112.548"
+       y1="-91.501999"
+       x2="112.548"
+       y2="-82.297325"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line229" />
+    <line
+       x1="131.548"
+       y1="-91.501999"
+       x2="131.548"
+       y2="-82.297325"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line231" />
+    <line
+       x1="112.548"
+       y1="-82.297325"
+       x2="131.548"
+       y2="-82.297325"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line233" />
+    <text
+       x="122.048"
+       y="-83.297325"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text235">19.0</text>
+    <line
+       x1="181.548"
+       y1="-114"
+       x2="181.548"
+       y2="-119.38527"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line237" />
+    <line
+       x1="200.548"
+       y1="-114"
+       x2="200.548"
+       y2="-119.38527"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line239" />
+    <line
+       x1="181.548"
+       y1="-119.38527"
+       x2="200.548"
+       y2="-119.38527"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line241" />
+    <text
+       x="191.048"
+       y="-120.38527"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text243">19.0</text>
+    <line
+       x1="189.44501"
+       y1="-105.403"
+       x2="189.44501"
+       y2="-105.403"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line245" />
+    <line
+       x1="181.548"
+       y1="-105.403"
+       x2="181.548"
+       y2="-105.403"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line247" />
+    <line
+       x1="189.44501"
+       y1="-105.403"
+       x2="181.548"
+       y2="-105.403"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line249" />
+    <text
+       x="185.49651"
+       y="-106.403"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text251">7.9</text>
+    <line
+       x1="181.548"
+       y1="-114"
+       x2="177.73079"
+       y2="-114"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line253" />
+    <line
+       x1="181.548"
+       y1="-91.502998"
+       x2="177.73079"
+       y2="-91.502998"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line255" />
+    <line
+       x1="177.73079"
+       y1="-114"
+       x2="177.73079"
+       y2="-91.502998"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line257" />
+    <text
+       x="177.73079"
+       y="-103.7515"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text259">22.5</text>
+    <line
+       x1="189.44501"
+       y1="-105.403"
+       x2="189.44501"
+       y2="-108.84098"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line261" />
+    <line
+       x1="192.64999"
+       y1="-105.403"
+       x2="192.64999"
+       y2="-108.84098"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line263" />
+    <line
+       x1="189.44501"
+       y1="-108.84098"
+       x2="192.64999"
+       y2="-108.84098"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line265" />
+    <text
+       x="191.0475"
+       y="-109.84098"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text267">3.2</text>
+    <line
+       x1="181.548"
+       y1="-91.502998"
+       x2="181.548"
+       y2="-83.197266"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line269" />
+    <line
+       x1="184.55"
+       y1="-91.502998"
+       x2="184.55"
+       y2="-83.197266"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line271" />
+    <line
+       x1="181.548"
+       y1="-83.197266"
+       x2="184.55"
+       y2="-83.197266"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line273" />
+    <text
+       x="183.04901"
+       y="-84.197266"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text275">3.0</text>
+    <line
+       x1="184.55"
+       y1="-88.5"
+       x2="177.73079"
+       y2="-88.5"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line277" />
+    <line
+       x1="184.55"
+       y1="-91.502998"
+       x2="177.73079"
+       y2="-91.502998"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line279" />
+    <line
+       x1="177.73079"
+       y1="-88.5"
+       x2="177.73079"
+       y2="-91.502998"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line281" />
+    <text
+       x="177.73079"
+       y="-91.001495"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text283">3.0</text>
+    <line
+       x1="184.55"
+       y1="-88.5"
+       x2="184.55"
+       y2="-83.197266"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line285" />
+    <line
+       x1="197.54601"
+       y1="-88.5"
+       x2="197.54601"
+       y2="-83.197266"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line287" />
+    <line
+       x1="184.55"
+       y1="-83.197266"
+       x2="197.54601"
+       y2="-83.197266"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line289" />
+    <text
+       x="191.048"
+       y="-84.197266"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text291">13.0</text>
+    <line
+       x1="192.64999"
+       y1="-100.097"
+       x2="192.64999"
+       y2="-100.097"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line293" />
+    <line
+       x1="192.6615"
+       y1="-88.511589"
+       x2="192.6615"
+       y2="-88.511589"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line295" />
+    <line
+       x1="192.64999"
+       y1="-100.097"
+       x2="192.6615"
+       y2="-88.511589"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line297" />
+    <text
+       x="192.65575"
+       y="-95.304291"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text299">13.0</text>
+    <line
+       x1="192.548"
+       y1="-30.583"
+       x2="192.548"
+       y2="-38.431786"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line301" />
+    <line
+       x1="200.548"
+       y1="-30.583"
+       x2="200.548"
+       y2="-38.431786"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line303" />
+    <line
+       x1="192.548"
+       y1="-38.431786"
+       x2="200.548"
+       y2="-38.431786"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line305" />
+    <text
+       x="196.548"
+       y="-39.431786"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text307">8.0</text>
+    <line
+       x1="192.548"
+       y1="0.167"
+       x2="192.548"
+       y2="-38.431786"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line309" />
+    <line
+       x1="189.548"
+       y1="0.167"
+       x2="189.548"
+       y2="-38.431786"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line311" />
+    <line
+       x1="192.548"
+       y1="-38.431786"
+       x2="189.548"
+       y2="-38.431786"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line313" />
+    <text
+       x="191.048"
+       y="-39.431786"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text315">3.0</text>
+    <line
+       x1="189.548"
+       y1="-30.583"
+       x2="189.548"
+       y2="-38.431786"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line317" />
+    <line
+       x1="184.798"
+       y1="-30.583"
+       x2="184.798"
+       y2="-38.431786"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line319" />
+    <line
+       x1="189.548"
+       y1="-38.431786"
+       x2="184.798"
+       y2="-38.431786"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line321" />
+    <text
+       x="187.173"
+       y="-39.431786"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text323">4.8</text>
+    <line
+       x1="192.548"
+       y1="0.167"
+       x2="207.91582"
+       y2="0.167"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line325" />
+    <line
+       x1="192.548"
+       y1="-30.583"
+       x2="207.91582"
+       y2="-30.583"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line327" />
+    <line
+       x1="207.91582"
+       y1="0.167"
+       x2="207.91582"
+       y2="-30.583"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line329" />
+    <text
+       x="207.91582"
+       y="-16.208"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text331">30.8</text>
+    <line
+       x1="200.548"
+       y1="-30.583"
+       x2="214.06941"
+       y2="-30.583"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line333" />
+    <line
+       x1="200.548"
+       y1="8.5"
+       x2="214.06941"
+       y2="8.5"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line335" />
+    <line
+       x1="214.06941"
+       y1="-30.583"
+       x2="214.06941"
+       y2="8.5"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line337" />
+    <text
+       x="214.06941"
+       y="-12.0415"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text339">39.1</text>
+    <line
+       x1="167.048"
+       y1="11.5"
+       x2="158.81424"
+       y2="11.5"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line341" />
+    <line
+       x1="167.048"
+       y1="8.5"
+       x2="158.81424"
+       y2="8.5"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line343" />
+    <line
+       x1="158.81424"
+       y1="11.5"
+       x2="158.81424"
+       y2="8.5"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line345" />
+    <text
+       x="158.81424"
+       y="9"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text347">3.0</text>
+    <line
+       x1="164.048"
+       y1="8.5"
+       x2="158.90521"
+       y2="8.5"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line349" />
+    <line
+       x1="164.048"
+       y1="0.167"
+       x2="158.90521"
+       y2="0.167"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line351" />
+    <line
+       x1="158.90521"
+       y1="8.5"
+       x2="158.90521"
+       y2="0.167"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line353" />
+    <text
+       x="158.90521"
+       y="3.3334999"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text355">8.3</text>
+    <line
+       x1="164.048"
+       y1="0.167"
+       x2="164.048"
+       y2="-38.44698"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line357" />
+    <line
+       x1="184.798"
+       y1="0.167"
+       x2="184.798"
+       y2="-38.44698"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line359" />
+    <line
+       x1="164.048"
+       y1="-38.44698"
+       x2="184.798"
+       y2="-38.44698"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line361" />
+    <text
+       x="174.423"
+       y="-39.44698"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text363">20.8</text>
+    <line
+       x1="164.048"
+       y1="8.5"
+       x2="164.048"
+       y2="14.624372"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line365" />
+    <line
+       x1="167.048"
+       y1="8.5"
+       x2="167.048"
+       y2="14.624372"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line367" />
+    <line
+       x1="164.048"
+       y1="14.624372"
+       x2="167.048"
+       y2="14.624372"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line369" />
+    <text
+       x="165.548"
+       y="13.624372"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text371">3.0</text>
+    <line
+       x1="167.048"
+       y1="11.5"
+       x2="170.24821"
+       y2="16.833677"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line373" />
+    <line
+       x1="172.048"
+       y1="8.5"
+       x2="175.24821"
+       y2="13.833677"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line375" />
+    <line
+       x1="170.24821"
+       y1="16.833677"
+       x2="175.24821"
+       y2="13.833677"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line377" />
+    <text
+       x="172.74821"
+       y="14.333677"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text379">5.8</text>
+    <line
+       x1="172.048"
+       y1="8.5"
+       x2="172.048"
+       y2="5.1922922"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line381" />
+    <line
+       x1="200.548"
+       y1="8.5"
+       x2="200.548"
+       y2="5.1922922"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line383" />
+    <line
+       x1="172.048"
+       y1="5.1922922"
+       x2="200.548"
+       y2="5.1922922"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line385" />
+    <text
+       x="186.298"
+       y="4.1922922"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text387">28.5</text>
+    <line
+       x1="131.548"
+       y1="11.5"
+       x2="137.34496"
+       y2="11.5"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line389" />
+    <line
+       x1="131.548"
+       y1="-13.5"
+       x2="137.34496"
+       y2="-13.5"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line391" />
+    <line
+       x1="137.34496"
+       y1="11.5"
+       x2="137.34496"
+       y2="-13.5"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line393" />
+    <text
+       x="137.34496"
+       y="-2"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text395">25.0</text>
+    <line
+       x1="131.548"
+       y1="-13.5"
+       x2="131.548"
+       y2="-19.64599"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line397" />
+    <line
+       x1="124.734"
+       y1="-13.5"
+       x2="124.734"
+       y2="-19.64599"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line399" />
+    <line
+       x1="131.548"
+       y1="-19.64599"
+       x2="124.734"
+       y2="-19.64599"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line401" />
+    <text
+       x="128.14101"
+       y="-20.64599"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text403">6.8</text>
+    <line
+       x1="124.731"
+       y1="-10.498"
+       x2="124.731"
+       y2="-19.516035"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line405" />
+    <line
+       x1="116.396"
+       y1="-10.498"
+       x2="116.396"
+       y2="-19.516035"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line407" />
+    <line
+       x1="124.731"
+       y1="-19.516035"
+       x2="116.396"
+       y2="-19.516035"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line409" />
+    <text
+       x="120.56351"
+       y="-20.516035"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text411">8.3</text>
+    <line
+       x1="116.396"
+       y1="-13.5"
+       x2="116.396"
+       y2="-19.516035"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line413" />
+    <line
+       x1="85.648003"
+       y1="-13.5"
+       x2="85.648003"
+       y2="-19.516035"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line415" />
+    <line
+       x1="116.396"
+       y1="-19.516035"
+       x2="85.648003"
+       y2="-19.516035"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line417" />
+    <text
+       x="101.022"
+       y="-20.516035"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text419">30.7</text>
+    <line
+       x1="124.734"
+       y1="-13.5"
+       x2="134.10149"
+       y2="-13.490644"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line421" />
+    <line
+       x1="124.731"
+       y1="-10.498"
+       x2="134.09848"
+       y2="-10.488644"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line423" />
+    <line
+       x1="134.10149"
+       y1="-13.490644"
+       x2="134.09848"
+       y2="-10.488644"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line425" />
+    <text
+       x="134.09998"
+       y="-12.989644"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text427">3.0</text>
+    <line
+       x1="85.648003"
+       y1="11.5"
+       x2="85.648003"
+       y2="21.159973"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line429" />
+    <line
+       x1="131.548"
+       y1="11.5"
+       x2="131.548"
+       y2="21.159973"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line431" />
+    <line
+       x1="85.648003"
+       y1="21.159973"
+       x2="131.548"
+       y2="21.159973"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line433" />
+    <text
+       x="108.59801"
+       y="20.159973"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text435">45.9</text>
+    <line
+       x1="62.548"
+       y1="0.24625449"
+       x2="67.053589"
+       y2="0.24625449"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line437" />
+    <line
+       x1="62.548"
+       y1="11.5"
+       x2="67.053589"
+       y2="11.5"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line439" />
+    <line
+       x1="67.053589"
+       y1="0.24625449"
+       x2="67.053589"
+       y2="11.5"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line441" />
+    <text
+       x="67.053589"
+       y="4.8731275"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text443">11.3</text>
+    <line
+       x1="62.548"
+       y1="0.24625449"
+       x2="66.417908"
+       y2="-2.853384"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line445" />
+    <line
+       x1="59.547401"
+       y1="-3.5"
+       x2="63.417309"
+       y2="-6.5996385"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line447" />
+    <line
+       x1="66.417908"
+       y1="-2.853384"
+       x2="63.417309"
+       y2="-6.5996385"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line449" />
+    <text
+       x="64.91761"
+       y="-5.726511"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text451">4.8</text>
+    <line
+       x1="52.601002"
+       y1="2.197"
+       x2="56.543186"
+       y2="2.197"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line453" />
+    <line
+       x1="52.601002"
+       y1="5.803"
+       x2="56.543186"
+       y2="5.803"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line455" />
+    <line
+       x1="56.543186"
+       y1="2.197"
+       x2="56.543186"
+       y2="5.803"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line457" />
+    <text
+       x="56.543186"
+       y="3"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text459">3.6</text>
+    <line
+       x1="52.601002"
+       y1="2.197"
+       x2="52.601002"
+       y2="-0.31733277"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line461" />
+    <line
+       x1="47.294998"
+       y1="2.197"
+       x2="47.294998"
+       y2="-0.31733277"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line463" />
+    <line
+       x1="52.601002"
+       y1="-0.31733277"
+       x2="47.294998"
+       y2="-0.31733277"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line465" />
+    <text
+       x="49.947998"
+       y="-1.3173327"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text467">5.3</text>
+    <line
+       x1="30.297598"
+       y1="11.5"
+       x2="30.297598"
+       y2="19.379324"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line469" />
+    <line
+       x1="62.548"
+       y1="11.5"
+       x2="62.548"
+       y2="19.379324"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line471" />
+    <line
+       x1="30.297598"
+       y1="19.379324"
+       x2="62.548"
+       y2="19.379324"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line473" />
+    <text
+       x="46.422798"
+       y="18.379324"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text475">32.3</text>
+    <line
+       x1="30.297598"
+       y1="11.5"
+       x2="26.039068"
+       y2="14.909775"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line477" />
+    <line
+       x1="27.298"
+       y1="7.753747"
+       x2="23.039471"
+       y2="11.163522"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line479" />
+    <line
+       x1="26.039068"
+       y1="14.909775"
+       x2="23.039471"
+       y2="11.163522"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line481" />
+    <text
+       x="24.539268"
+       y="12.036648"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text483">4.8</text>
+    <line
+       x1="27.298"
+       y1="7.7519999"
+       x2="27.298"
+       y2="1.8344028"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line485" />
+    <line
+       x1="5.0475979"
+       y1="7.7519999"
+       x2="5.0475979"
+       y2="1.8344028"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line487" />
+    <line
+       x1="27.298"
+       y1="1.8344028"
+       x2="5.0475979"
+       y2="1.8344028"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line489" />
+    <text
+       x="16.172798"
+       y="0.8344028"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text491">22.3</text>
+    <line
+       x1="5.0475979"
+       y1="7.7519999"
+       x2="1.8521849"
+       y2="10.310544"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line493" />
+    <line
+       x1="2.0480001"
+       y1="4.0057468"
+       x2="-1.1474129"
+       y2="6.564291"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line495" />
+    <line
+       x1="1.8521849"
+       y1="10.310544"
+       x2="-1.1474129"
+       y2="6.564291"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line497" />
+    <text
+       x="0.352386"
+       y="7.4374175"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text499">4.8</text>
+    <line
+       x1="2.0480001"
+       y1="4.0057468"
+       x2="-1.5536733"
+       y2="4.0057468"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line501" />
+    <line
+       x1="2.0480001"
+       y1="-4.2474022"
+       x2="-1.5536733"
+       y2="-4.2474022"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line503" />
+    <line
+       x1="-1.5536733"
+       y1="4.0057468"
+       x2="-1.5536733"
+       y2="-4.2474022"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line505" />
+    <text
+       x="-1.5536733"
+       y="-1.1208277"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text507">8.3</text>
+    <line
+       x1="2.0480001"
+       y1="-4.2474022"
+       x2="-0.064571194"
+       y2="-6.8858314"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line509" />
+    <line
+       x1="5.7955022"
+       y1="-7.2480001"
+       x2="3.6829309"
+       y2="-9.8864298"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line511" />
+    <line
+       x1="-0.064571194"
+       y1="-6.8858314"
+       x2="3.6829309"
+       y2="-9.8864298"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line513" />
+    <text
+       x="1.8091799"
+       y="-9.3861303"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text515">4.8</text>
+    <line
+       x1="5.7955022"
+       y1="-7.2480001"
+       x2="5.7955022"
+       y2="-10.413938"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line517" />
+    <line
+       x1="27.298"
+       y1="-7.2480001"
+       x2="27.298"
+       y2="-10.413938"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line519" />
+    <line
+       x1="5.7955022"
+       y1="-10.413938"
+       x2="27.298"
+       y2="-10.413938"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line521" />
+    <text
+       x="16.546751"
+       y="-11.413938"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text523">21.5</text>
+    <line
+       x1="27.298"
+       y1="-7.2480001"
+       x2="29.960051"
+       y2="-9.3787756"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line525" />
+    <line
+       x1="30.298"
+       y1="-3.5"
+       x2="32.960049"
+       y2="-5.6307759"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line527" />
+    <line
+       x1="29.960051"
+       y1="-9.3787756"
+       x2="32.960049"
+       y2="-5.6307759"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line529" />
+    <text
+       x="31.460051"
+       y="-8.504776"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text531">4.8</text>
+    <line
+       x1="59.547401"
+       y1="-3.5"
+       x2="59.547401"
+       y2="-10.331179"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line533" />
+    <line
+       x1="30.298"
+       y1="-3.5"
+       x2="30.298"
+       y2="-10.331179"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line535" />
+    <line
+       x1="59.547401"
+       y1="-10.331179"
+       x2="30.298"
+       y2="-10.331179"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line537" />
+    <text
+       x="44.922699"
+       y="-11.331179"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text539">29.2</text>
+    <line
+       x1="27.298"
+       y1="-7.2480001"
+       x2="27.298"
+       y2="-7.2480001"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line541" />
+    <line
+       x1="27.295"
+       y1="7.75"
+       x2="27.295"
+       y2="7.75"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line543" />
+    <line
+       x1="27.298"
+       y1="-7.2480001"
+       x2="27.295"
+       y2="7.75"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line545" />
+    <text
+       x="27.296501"
+       y="-0.74900007"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text547">29.2</text>
+    <line
+       x1="30.297598"
+       y1="11.5"
+       x2="30.297598"
+       y2="11.5"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line549" />
+    <line
+       x1="30.298"
+       y1="-3.5"
+       x2="30.298"
+       y2="-3.5"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line551" />
+    <line
+       x1="30.297598"
+       y1="11.5"
+       x2="30.298"
+       y2="-3.5"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line553" />
+    <text
+       x="30.297798"
+       y="3"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text555">29.2</text>
+    <line
+       x1="38.044998"
+       y1="84.498001"
+       x2="38.044998"
+       y2="80.825562"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line557" />
+    <line
+       x1="41.050999"
+       y1="84.498001"
+       x2="41.050999"
+       y2="80.825562"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line559" />
+    <line
+       x1="38.044998"
+       y1="80.825562"
+       x2="41.050999"
+       y2="80.825562"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line561" />
+    <text
+       x="39.547997"
+       y="79.825562"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text563">3.0</text>
+    <line
+       x1="30.049999"
+       y1="74.998001"
+       x2="30.049999"
+       y2="69.955338"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line565" />
+    <line
+       x1="49.548"
+       y1="74.998001"
+       x2="49.548"
+       y2="69.955338"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line567" />
+    <line
+       x1="30.049999"
+       y1="69.955338"
+       x2="49.548"
+       y2="69.955338"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line569" />
+    <text
+       x="39.799"
+       y="68.955338"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text571">19.5</text>
+    <line
+       x1="49.548"
+       y1="78"
+       x2="51.990177"
+       y2="78"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line573" />
+    <line
+       x1="49.548"
+       y1="74.998001"
+       x2="51.990177"
+       y2="74.998001"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line575" />
+    <line
+       x1="51.990177"
+       y1="78"
+       x2="51.990177"
+       y2="74.998001"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line577" />
+    <text
+       x="51.990177"
+       y="75.499001"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text579">3.0</text>
+    <line
+       x1="49.548"
+       y1="78"
+       x2="49.548"
+       y2="69.955338"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line581" />
+    <line
+       x1="62.548"
+       y1="78"
+       x2="62.548"
+       y2="69.955338"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line583" />
+    <line
+       x1="49.548"
+       y1="69.955338"
+       x2="62.548"
+       y2="69.955338"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line585" />
+    <text
+       x="56.048"
+       y="68.955338"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text587">13.0</text>
+    <line
+       x1="27.049999"
+       y1="78"
+       x2="27.049999"
+       y2="69.928246"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line589" />
+    <line
+       x1="30.049999"
+       y1="78"
+       x2="30.049999"
+       y2="69.928246"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line591" />
+    <line
+       x1="27.049999"
+       y1="69.928246"
+       x2="30.049999"
+       y2="69.928246"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line593" />
+    <text
+       x="28.549999"
+       y="68.928246"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text595">3.0</text>
+    <line
+       x1="27.049999"
+       y1="90.996002"
+       x2="27.049999"
+       y2="99.273903"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line597" />
+    <line
+       x1="62.548"
+       y1="90.996002"
+       x2="62.548"
+       y2="99.273903"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line599" />
+    <line
+       x1="27.049999"
+       y1="99.273903"
+       x2="62.548"
+       y2="99.273903"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line601" />
+    <text
+       x="44.799"
+       y="98.273903"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text603">35.5</text>
+    <line
+       x1="62.548"
+       y1="90.996002"
+       x2="67.453575"
+       y2="90.996002"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line605" />
+    <line
+       x1="62.548"
+       y1="78"
+       x2="67.453575"
+       y2="78"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line607" />
+    <line
+       x1="67.453575"
+       y1="90.996002"
+       x2="67.453575"
+       y2="78"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line609" />
+    <text
+       x="67.453575"
+       y="83.498001"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text611">13.0</text>
+    <line
+       x1="38.044998"
+       y1="84.498001"
+       x2="38.044998"
+       y2="84.498001"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line613" />
+    <line
+       x1="27.093977"
+       y1="84.499977"
+       x2="27.093977"
+       y2="84.499977"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line615" />
+    <line
+       x1="38.044998"
+       y1="84.498001"
+       x2="27.093977"
+       y2="84.499977"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line617" />
+    <text
+       x="32.569489"
+       y="83.498993"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text619">13.0</text>
+    <line
+       x1="39.548"
+       y1="86"
+       x2="39.548"
+       y2="86"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line621" />
+    <line
+       x1="39.532516"
+       y1="94.064316"
+       x2="39.532516"
+       y2="94.064316"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line623" />
+    <line
+       x1="39.548"
+       y1="86"
+       x2="39.532516"
+       y2="94.064316"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line625" />
+    <text
+       x="39.54026"
+       y="89.032158"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text627">13.0</text>
+    <line
+       x1="111.551"
+       y1="90.998001"
+       x2="111.551"
+       y2="99.134224"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line629" />
+    <line
+       x1="105.548"
+       y1="90.998001"
+       x2="105.548"
+       y2="99.134224"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line631" />
+    <line
+       x1="111.551"
+       y1="99.134224"
+       x2="105.548"
+       y2="99.134224"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line633" />
+    <text
+       x="108.5495"
+       y="98.134224"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text635">6.0</text>
+    <line
+       x1="111.551"
+       y1="93.998001"
+       x2="111.551"
+       y2="99.053421"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line637" />
+    <line
+       x1="124.546"
+       y1="93.998001"
+       x2="124.546"
+       y2="99.053421"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line639" />
+    <line
+       x1="111.551"
+       y1="99.053421"
+       x2="124.546"
+       y2="99.053421"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line641" />
+    <text
+       x="118.0485"
+       y="98.053421"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text643">13.0</text>
+    <line
+       x1="124.546"
+       y1="90.998001"
+       x2="124.546"
+       y2="99.053421"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line645" />
+    <line
+       x1="131.548"
+       y1="90.998001"
+       x2="131.548"
+       y2="99.053421"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line647" />
+    <line
+       x1="124.546"
+       y1="99.053421"
+       x2="131.548"
+       y2="99.053421"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line649" />
+    <text
+       x="128.047"
+       y="98.053421"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text651">7.0</text>
+    <line
+       x1="105.548"
+       y1="90.998001"
+       x2="105.548"
+       y2="105.35587"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line653" />
+    <line
+       x1="131.548"
+       y1="90.998001"
+       x2="131.548"
+       y2="105.35587"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line655" />
+    <line
+       x1="105.548"
+       y1="105.35587"
+       x2="131.548"
+       y2="105.35587"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line657" />
+    <text
+       x="118.548"
+       y="104.35587"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text659">26.0</text>
+    <line
+       x1="105.548"
+       y1="90.998001"
+       x2="98.76358"
+       y2="90.998001"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line661" />
+    <line
+       x1="105.548"
+       y1="71.5"
+       x2="98.76358"
+       y2="71.5"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line663" />
+    <line
+       x1="98.76358"
+       y1="90.998001"
+       x2="98.76358"
+       y2="71.5"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line665" />
+    <text
+       x="98.76358"
+       y="80.249001"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text667">19.5</text>
+    <line
+       x1="111.551"
+       y1="93.998001"
+       x2="98.76358"
+       y2="93.998001"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line669" />
+    <line
+       x1="111.551"
+       y1="90.998001"
+       x2="98.76358"
+       y2="90.998001"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line671" />
+    <line
+       x1="98.76358"
+       y1="93.998001"
+       x2="98.76358"
+       y2="90.998001"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line673" />
+    <text
+       x="98.76358"
+       y="91.498001"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text675">3.0</text>
+    <line
+       x1="111.551"
+       y1="71.5"
+       x2="98.76358"
+       y2="71.5"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line677" />
+    <line
+       x1="111.551"
+       y1="58.5"
+       x2="98.76358"
+       y2="58.5"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line679" />
+    <line
+       x1="98.76358"
+       y1="71.5"
+       x2="98.76358"
+       y2="58.5"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line681" />
+    <text
+       x="98.76358"
+       y="64"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text683">13.0</text>
+    <line
+       x1="111.551"
+       y1="58.5"
+       x2="88.899048"
+       y2="58.5"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line685" />
+    <line
+       x1="111.551"
+       y1="93.998001"
+       x2="88.899048"
+       y2="93.998001"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line687" />
+    <line
+       x1="88.899048"
+       y1="58.5"
+       x2="88.899048"
+       y2="93.998001"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line689" />
+    <text
+       x="88.899048"
+       y="75.249001"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text691">35.5</text>
+    <line
+       x1="171.54601"
+       y1="67.499001"
+       x2="157.02467"
+       y2="67.499001"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line693" />
+    <line
+       x1="171.54601"
+       y1="80.5"
+       x2="157.02467"
+       y2="80.5"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line695" />
+    <line
+       x1="157.02467"
+       y1="67.499001"
+       x2="157.02467"
+       y2="80.5"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line697" />
+    <text
+       x="157.02467"
+       y="72.999496"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text699">13.0</text>
+    <line
+       x1="165.048"
+       y1="61"
+       x2="148.47482"
+       y2="61"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line701" />
+    <line
+       x1="165.048"
+       y1="87"
+       x2="148.47482"
+       y2="87"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line703" />
+    <line
+       x1="148.47482"
+       y1="61"
+       x2="148.47482"
+       y2="87"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line705" />
+    <text
+       x="148.47482"
+       y="73"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text707">26.0</text>
+    <line
+       x1="200.548"
+       y1="58.5"
+       x2="213.3903"
+       y2="58.5"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line709" />
+    <line
+       x1="200.548"
+       y1="89.5"
+       x2="213.3903"
+       y2="89.5"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line711" />
+    <line
+       x1="213.3903"
+       y1="58.5"
+       x2="213.3903"
+       y2="89.5"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line713" />
+    <text
+       x="213.3903"
+       y="73"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text715">31.0</text>
+    <line
+       x1="177.548"
+       y1="61.497002"
+       x2="177.548"
+       y2="52.86219"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line717" />
+    <line
+       x1="189.55"
+       y1="61.497002"
+       x2="189.55"
+       y2="52.86219"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line719" />
+    <line
+       x1="177.548"
+       y1="52.86219"
+       x2="189.55"
+       y2="52.86219"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line721" />
+    <text
+       x="183.54901"
+       y="51.86219"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text723">12.0</text>
+    <line
+       x1="179.54601"
+       y1="74.25"
+       x2="179.54601"
+       y2="56.192959"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line725" />
+    <line
+       x1="189.55"
+       y1="74.25"
+       x2="189.55"
+       y2="56.192959"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line727" />
+    <line
+       x1="179.54601"
+       y1="56.192959"
+       x2="189.55"
+       y2="56.192959"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line729" />
+    <text
+       x="184.548"
+       y="55.192959"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text731">10.0</text>
+    <line
+       x1="174.55"
+       y1="67.499001"
+       x2="174.55"
+       y2="63.092403"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line733" />
+    <line
+       x1="171.54601"
+       y1="67.499001"
+       x2="171.54601"
+       y2="63.092403"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line735" />
+    <line
+       x1="174.55"
+       y1="63.092403"
+       x2="171.54601"
+       y2="63.092403"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line737" />
+    <text
+       x="173.048"
+       y="62.092403"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text739">3.0</text>
+    <line
+       x1="165.048"
+       y1="87"
+       x2="165.06075"
+       y2="91.724297"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line741" />
+    <line
+       x1="162.04396"
+       y1="87.008095"
+       x2="162.05669"
+       y2="91.732391"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line743" />
+    <line
+       x1="165.06075"
+       y1="91.724297"
+       x2="162.05669"
+       y2="91.732391"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line745" />
+    <text
+       x="163.55872"
+       y="90.72834"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text747">3.0</text>
+    <line
+       x1="165.048"
+       y1="87"
+       x2="165.048"
+       y2="91.72982"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line749" />
+    <line
+       x1="168.548"
+       y1="87"
+       x2="168.548"
+       y2="91.72982"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line751" />
+    <line
+       x1="165.048"
+       y1="91.72982"
+       x2="168.548"
+       y2="91.72982"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line753" />
+    <text
+       x="166.798"
+       y="90.72982"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text755">3.5</text>
+    <line
+       x1="171.54601"
+       y1="80.5"
+       x2="171.54601"
+       y2="91.742287"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line757" />
+    <line
+       x1="168.548"
+       y1="80.5"
+       x2="168.548"
+       y2="91.742287"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line759" />
+    <line
+       x1="171.54601"
+       y1="91.742287"
+       x2="168.548"
+       y2="91.742287"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line761" />
+    <text
+       x="170.047"
+       y="90.742287"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text763">3.0</text>
+    <line
+       x1="177.548"
+       y1="86.501999"
+       x2="177.548"
+       y2="91.708694"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line765" />
+    <line
+       x1="190.549"
+       y1="86.501999"
+       x2="190.549"
+       y2="91.708694"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line767" />
+    <line
+       x1="177.548"
+       y1="91.708694"
+       x2="190.549"
+       y2="91.708694"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line769" />
+    <text
+       x="184.04849"
+       y="90.708694"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text771">13.0</text>
+    <line
+       x1="162.048"
+       y1="89.5"
+       x2="162.048"
+       y2="97.561157"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line773" />
+    <line
+       x1="200.548"
+       y1="89.5"
+       x2="200.548"
+       y2="97.561157"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line775" />
+    <line
+       x1="162.048"
+       y1="97.561157"
+       x2="200.548"
+       y2="97.561157"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line777" />
+    <text
+       x="181.298"
+       y="96.561157"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text779">38.5</text>
+    <line
+       x1="197.55"
+       y1="80.5"
+       x2="197.55"
+       y2="91.607979"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line781" />
+    <line
+       x1="200.548"
+       y1="80.5"
+       x2="200.548"
+       y2="91.607979"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line783" />
+    <line
+       x1="197.55"
+       y1="91.607979"
+       x2="200.548"
+       y2="91.607979"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line785" />
+    <text
+       x="199.04901"
+       y="90.607979"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text787">3.0</text>
+    <line
+       x1="194.54601"
+       y1="80.5"
+       x2="194.54601"
+       y2="91.607979"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line789" />
+    <line
+       x1="197.55"
+       y1="80.5"
+       x2="197.55"
+       y2="91.607979"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line791" />
+    <line
+       x1="194.54601"
+       y1="91.607979"
+       x2="197.55"
+       y2="91.607979"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line793" />
+    <text
+       x="196.048"
+       y="90.607979"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text795">3.0</text>
+    <line
+       x1="184.548"
+       y1="79.251999"
+       x2="184.45103"
+       y2="79.252518"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line797" />
+    <line
+       x1="184.5696"
+       y1="83.317451"
+       x2="184.47264"
+       y2="83.317963"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line799" />
+    <line
+       x1="184.45103"
+       y1="79.252518"
+       x2="184.47264"
+       y2="83.317963"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line801" />
+    <text
+       x="184.46184"
+       y="80.28524"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text803">4.1</text>
+    <line
+       x1="177.548"
+       y1="86.501999"
+       x2="175.90633"
+       y2="86.501999"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line805" />
+    <line
+       x1="177.548"
+       y1="89.5"
+       x2="175.90633"
+       y2="89.5"
+       stroke="#808080"
+       stroke-width="0.3"
+       stroke-dasharray="2, 2"
+       id="line807" />
+    <line
+       x1="175.90633"
+       y1="86.501999"
+       x2="175.90633"
+       y2="89.5"
+       stroke="#00ffff"
+       stroke-width="0.5"
+       marker-start="url(#seta_cota)"
+       marker-end="url(#seta_cota)"
+       id="line809" />
+    <text
+       x="175.90633"
+       y="87.000999"
+       fill="#d4a017"
+       font-family="monospace"
+       font-size="3px"
+       text-anchor="middle"
+       id="text811">3.0</text>
+  </g>
+</svg>
